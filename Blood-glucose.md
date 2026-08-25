@@ -1,4 +1,3 @@
-# Blood glucose
 Your blood glucose (blood sugar) level has stark effects on your health. The main threat of hypoglycemia is loss of brain function, while hyperglycemia causes extreme dehydration.
 
 Blood glucose is clamped to a range between 0.0 and 50.0 mmol/l (900 mg/dl).
