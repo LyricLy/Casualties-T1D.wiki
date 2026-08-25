@@ -34,3 +34,15 @@ Effects of hyperglycemia, or high blood sugar, begin above 10.0 mmol/l (180 mg/d
 - Saturation is reduced by 0.035 times the base hunger rate for every point above.
 - Blood viscosity is raised by 1 for every point above 20 mmol/l (360 mg/dl) at a rate of 0.1/s.
 - The rate at which limbs heal is reduced by 0.025 for every point above, meaning they will heal half as quickly at 30.0 mmol/l (540 mg/dl) and won't heal at all at the maximum of 50.0 mmol/l (900 mg/dl).
+
+## Affected by
+Glucose rises naturally at a rate of 0.03 mmol/l (0.54 mg/dl) per second. Eating carbohydrates will raise it further, while insulin lowers it.
+
+Changes to blood glucose don't occur immediately, but over time according to the [effect curves](Effect-curves).
+
+### Pancreas
+The body's pancreas should act to try to normalize blood glucose. Every 30 seconds, if blood glucose is out of range, it will apply a "push" with either insulin or glucagon to push it back to a normal level:
+- If above 5.6 mmol/l (~101 mg/dl), enough insulin is applied to reach halfway to 4.0 mmol/l (72 mg/dl).
+- If below 4.4 mmol/l (~79 mg/dl), enough glucagon is applied to reach halfway to 6.0 mmol/l (108 mg/dl).
+However, the experiment is diabetic and the effect of the pancreas is reduced to 5% of this. (This is affected by the "Pancreatic function" setting.)
+Insulin given by the pancreas helps to avoid [ketones](Ketones) and is affected by insulin sensitivity.
