@@ -8,4 +8,5 @@ The colours are as follows:
 - Blue: Insulin glargine
 - Green: Simple carbohydrates (sugar)
 - Yellow: Complex carbohydrates (starch)
+
 Note that most foods have a mix of simple and complex carbohydrates.
